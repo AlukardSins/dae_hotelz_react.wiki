@@ -1,5 +1,8 @@
 # He aquí las instrucciones 😇
 ## Instalación
-    TODO
+    npm install
+
 ## Ejecución
-    TODO
+    npm start
+
+Asi de facil 😉 
