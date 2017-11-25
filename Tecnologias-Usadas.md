@@ -11,10 +11,11 @@
 >>+ Heroku
 >>+ CodeShip
 >>+ Codacy
->>
->> Y por supuesto GitHub
+>>+ GitHub
+>>+ Metodologías ágiles
+>>+ Integración continua
 >
-> Y consumimos algunas apis en:
+> Y consumimos algunas APIs en:
 >>+ Scala
 >>+ Go-Lang
 >>+ Python 3
